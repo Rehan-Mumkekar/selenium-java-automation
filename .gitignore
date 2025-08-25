@@ -1,0 +1,16 @@
+# Ignore compiled class files
+*.class
+
+# Ignore IDE settings
+.vscode/
+.idea/
+
+# Ignore OS files
+.DS_Store
+
+# Ignore build outputs
+bin/
+out/
+
+# Ignore drivers
+chromedriver.exe
